@@ -277,6 +277,13 @@ main {
 /* STUDENTS: Start of recommended modifications */
 /* You can alter colours, fonts, sizing, or layout for .card-front and .card-back below. */
 
+#part-of-speech {
+	font-size: 80%;
+	color: #2f38b5;
+	background-color: #309720;
+	margin-bottom: 0.5rem;
+}
+
 /* Styles for the front side of the card. */
 .card-front {
 	color: #11222d;

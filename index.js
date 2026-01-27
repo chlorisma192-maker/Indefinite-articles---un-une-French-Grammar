@@ -96,7 +96,7 @@ function renderCard() {
 
 	// Update the front side with the current card's word
 	const currentCard = cards[currentIndex];
-	document.getElementById("card-front-word").textContent = currentCard.word;
+	document.getElementById("card-front-word").textContent = "_____ " + currentCard.word + "(n.)";
 
 	// Wait for the back side to become invisible before updating the content on the back side
 	setTimeout(() => {
