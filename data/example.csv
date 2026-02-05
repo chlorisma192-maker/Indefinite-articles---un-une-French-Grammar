@@ -1,0 +1,41 @@
+﻿Card_ID,Card_Front_Word,IPA,English_Meaning,Traditional_Chinese_Meaning,Answer,Example_Sentence1,Example_English_Translation1,Example_Chinese_Translation1,Example_Sentence2,Example_English_Translation2,Example_Chinese_Translation2,image
+FR001,garçon,/ɡaʁ.sɔ̃/,boy,男孩,un,J'ai vu un garçon au parc.,I saw a boy at the park.,我喺公園見到一個男孩。,Un garçon joue dehors.,A boy is playing outside.,一個男孩喺外面玩。,res/FR001.jpg
+FR002,fille,/fi.j/,girl,女孩,une,Une fille lit un livre.,A girl is reading a book.,一個女孩喺度睇書。,Je connais une fille gentille.,I know a nice girl.,我識一個好 nice 嘅女孩。,res/FR002.jpg
+FR003,chien,/ʃjɛ̃/,dog,狗,un,Un chien aboie fort.,A dog barks loudly.,一隻狗大聲吠。,J'ai un chien noir.,I have a black dog.,我有一隻黑狗。,res/FR003.jpg
+FR004,mur,/myʁ/,wall,牆,un,Un mur est haut.,A wall is high.,一面牆好高。,Un mur est blanc.,A wall is white.,一面牆係白色嘅。,res/FR004.jpg
+FR005,livre,/li.vʁ/,book,書,un,Un livre est sur la table.,A book is on the table.,一本書喺枱上面。,J'achète un livre demain.,I'll buy a book tomorrow.,我聽日會買一本書。,res/FR005.jpg
+FR006,table,/tabl/,table,枱,une,Une table est dans la salle.,A table is in the room.,一張枱喺房入面。,Une table est en bois.,A table is made of wood.,一張枱係木造嘅。,res/FR006.jpg
+FR007,stylo,/sti.lo/,pen,筆,un,Un stylo est bleu.,A pen is blue.,一支筆係藍色嘅。,J'ai perdu un stylo.,I lost a pen.,我唔見咗一支筆。,res/FR007.jpg
+FR008,chaise,/ʃɛz/,chair,椅,une,Une chaise est cassée.,A chair is broken.,一張椅壞咗。,Une chaise est confortable.,A chair is comfortable.,一張椅好舒服。,res/FR008.jpg
+FR009,arbre,/aʁbʁ/,tree,樹,un,Un arbre grandit vite.,A tree grows quickly.,一棵樹好快長大。,Un arbre est vert.,A tree is green.,一棵樹係綠色嘅。,res/FR009.jpg
+FR010,fleur,/flœʁ/,flower,花,une,Une fleur est belle.,A flower is beautiful.,一朵花好靚。,Une fleur pousse au jardin.,A flower grows in the garden.,一朵花喺花園入面生長。,res/FR010.jpg
+FR011,chaussure,/ʃo.syʁ/,shoe,鞋,une,Une chaussure est neuve.,A shoe is new.,一隻鞋係新嘅。,Une chaussure est noire.,A shoe is black.,一隻鞋係黑色嘅。,res/FR011.jpg
+FR012,voiture,/vwa.tyʁ/,car,車,une,Une voiture est rouge.,A car is red.,一架車係紅色嘅。,Je vois une voiture rapide.,I see a fast car.,我見到一架好快嘅車。,res/FR012.jpg
+FR013,sac,/sak/,bag,袋,un,Un sac est lourd.,A bag is heavy.,一個袋好重。,J'ai un sac neuf.,I have a new bag.,我有一個新袋。,res/FR013.jpg
+FR014,maison,/mɛ.zɔ̃/,house,屋,une,Une maison est grande.,A house is big.,一間屋好大。,Une maison est près d'ici.,A house is near here.,一間屋喺附近。,res/FR014.jpg
+FR015,téléphone,/te.le.fɔn/,phone,電話,un,Un téléphone sonne.,A phone is ringing.,一部電話喺度響。,J'achète un téléphone.,I buy a phone.,我買一部電話。,res/FR015.jpg
+FR016,école,/e.kɔl/,school,學校,une,Une école est ouverte.,A school is open.,一間學校開咗門。,Une école est loin.,A school is far.,一間學校好遠。,res/FR016.jpg
+FR017,ordinateur,/ɔʁ.di.na.tœʁ/,computer,電腦,un,Un ordinateur est utile.,A computer is useful.,一部電腦好有用。,J'ai un ordinateur portable.,I have a laptop.,我有一部手提電腦。,res/FR017.jpg
+FR018,fenêtre,/fə.nɛtʁ/,window,窗,une,Une fenêtre est ouverte.,A window is open.,一扇窗開咗。,Une fenêtre est sale.,A window is dirty.,一扇窗好污糟。,res/FR018.jpg
+FR019,vélo,/ve.lo/,bike,單車,un,Un vélo est rapide.,A bike is fast.,一架單車好快。,Je roule sur un vélo.,I ride a bike.,我踩一架單車。,res/FR019.jpg
+FR020,porte,/pɔʁt/,door,門,une,Une porte est fermée.,A door is closed.,一扇門關咗。,Une porte est en bois.,A door is made of wood.,一扇門係木造嘅。,res/FR020.jpg
+FR021,train,/tʁɛ̃/,train,火車,un,Un train arrive tard.,A train arrives late.,一架火車遲到。,Je prends un train.,I take a train.,我搭一架火車。,res/FR021.jpg
+FR022,rue,/ʁy/,street,街,une,Une rue est calme.,A street is quiet.,一條街好靜。,Une rue est longue.,A street is long.,一條街好長。,res/FR022.jpg
+FR023,avion,/a.vjɔ̃/,plane,飛機,un,Un avion vole haut.,A plane flies high.,一架飛機飛得好高。,Je vois un avion.,I see a plane.,我見到一架飛機。,res/FR023.jpg
+FR024,ville,/vil/,city,城市,une,Une ville est bruyante.,A city is noisy.,一座城市好嘈。,Une ville est grande.,A city is big.,一座城市好大。,res/FR024.jpg
+FR025,bateau,/ba.to/,boat,船,un,Un bateau navigue.,A boat sails.,一艘船喺度航行。,Un bateau est sur l'eau.,A boat is on the water.,一艘船喺水上面。,res/FR025.jpg
+FR026,plage,/plaʒ/,beach,沙灘,une,Une plage est belle.,A beach is beautiful.,一個沙灘好靚。,Une plage est près d'ici.,A beach is near here.,一個沙灘喺附近。,res/FR026.jpg
+FR027,cheval,/ʃə.val/,horse,馬,un,Un cheval court vite.,A horse runs fast.,一匹馬跑得好快。,Je vois un cheval brun.,I see a brown horse.,我見到一匹啡色馬。,res/FR027.jpg
+FR028,montagne,/mɔ̃.taɲ/,mountain,山,une,Une montagne est haute.,A mountain is high.,一座山好高。,Une montagne est loin.,A mountain is far.,一座山好遠。,res/FR028.jpg
+FR029,lion,/ljɔ̃/,lion,獅子,un,Un lion rugit fort.,A lion roars loudly.,一隻獅子大聲吼。,Un lion est dans la savane.,A lion is in the savanna.,一隻獅子喺草原入面。,res/FR029.jpg
+FR030,rivière,/ʁi.vjɛʁ/,river,河,une,Une rivière coule doucement.,A river flows gently.,一條河慢慢流。,Une rivière est près d'ici.,A river is near here.,一條河喺附近。,res/FR030.jpg
+FR031,poisson,/pwa.sɔ̃/,fish,魚,un,Un poisson nage vite.,A fish swims fast.,一條魚游得好快。,J'ai vu un poisson coloré.,I saw a colorful fish.,我見到一條好多顏色嘅魚。,res/FR031.jpg
+FR032,pomme,/pɔm/,apple,蘋果,une,Une pomme est rouge.,An apple is red.,一個蘋果係紅色嘅。,Je mange une pomme.,I eat an apple.,我食一個蘋果。,res/FR032.jpg
+FR033,oiseau,/wa.zo/,bird,鳥,un,Un oiseau chante.,A bird sings.,一隻鳥喺度唱歌。,Un oiseau vole dans le ciel.,A bird flies in the sky.,一隻鳥喺天上飛。,res/FR033.jpg
+FR034,banane,/ba.nan/,banana,香蕉,une,Une banane est jaune.,A banana is yellow.,一個香蕉係黃色嘅。,J'achète une banane.,I buy a banana.,我買一個香蕉。,res/FR034.jpg
+FR035,crayon,/kʁɛ.jɔ̃/,pencil,鉛筆,un,Un crayon est cassé.,A pencil is broken.,一支鉛筆斷咗。,J'ai un crayon rouge.,I have a red pencil.,我有一支紅色鉛筆。,res/FR035.jpg
+FR036,orange,/o.ʁɑ̃ʒ/,orange,橙,une,Une orange est juteuse.,An orange is juicy.,一個橙好多汁。,Je prends une orange.,I take an orange.,我拎一個橙。,res/FR036.jpg
+FR037,cahier,/ka.je/,notebook,筆記本,un,Un cahier est plein.,A notebook is full.,一本筆記本寫滿咗。,J'ai un cahier neuf.,I have a new notebook.,我有一本新筆記本。,res/FR037.jpg
+FR038,assiette,/a.sjɛt/,plate,碟,une,Une assiette est blanche.,A plate is white.,一個碟係白色嘅。,Une assiette est sur la table.,A plate is on the table.,一個碟喺枱上面。,res/FR038.jpg
+FR039,bureau,/by.ʁo/,desk,書枱,un,Un bureau est en bois.,A desk is made of wood.,一張書枱係木造嘅。,Un bureau est dans la chambre.,A desk is in the room.,一張書枱喺房入面。,res/FR039.jpg
+FR040,tasse,/tas/,cup,杯,une,Une tasse est chaude.,A cup is hot.,一個杯好熱。,Une tasse est sur la table.,A cup is on the table.,一個杯喺枱上面。,res/FR040.jpg

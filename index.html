@@ -3,7 +3,7 @@
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<title>Vanilla Flashcard App Template</title>
+		<title>Un/Une French Grammar</title>
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<!-- The font used for the flashcard app. You can change this to any other font. -->
@@ -16,7 +16,7 @@
 			<!-- The heading includes a button to show/hide all flashcard entries. -->
 			<h1 id="heading">
 				<button id="toggle-entries" title="Show All Entries">|||</button>
-				Vanilla Flashcard App Template
+				Un/Une French Grammar
 			</h1>
 			<!-- A list of all cards for quick access -->
 			<div id="entries" class="transition-fade transition-slide-from-left transition-slide-from-top" hidden>
@@ -26,7 +26,8 @@
 							<tr>
 								<th>ID</th>
 								<th>Word</th>
-								<th>Due Date</th>
+								<th>Answer</th>
+								<th>Level</th>
 							</tr>
 						</thead>
 						<tbody id="entries-body"></tbody>
@@ -35,37 +36,95 @@
 			</div>
 			<!-- The flashcard area. Clicking flips between front and back by setting `dataset.side`. -->
 			<div id="card">
-				<button id="card-inner" data-side="front">
+				<div id="card-inner" data-side="front">
 					<!-- STUDENTS: Start of recommended modifications -->
 					<!-- Add and rearrange HTML elements inside .card-front and .card-back below. -->
-					<div class="card-face card-front">
-
-						<span id="card-front-word"></span>
-						<audio id="card-front-audio" controls></audio>
-						<p>
-							<span id="english-meaning"></span>
-							<span id="chinese-meaning"></span>
+				<div class="card-face card-front">
+					<div class="front-container">
+						<div class="front-content">
+							<div class="front-row">
+								<span id="card-front-blank">_____ </span>
+								<span id="card-front-word"></span>
+								<span id="card-front-pos">(n.)</span>
+								<div class="audio-buttons-container">
+									<button id="card-front-audio" class="audio-btn" title="Listen">
+										<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+											<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+											<path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+										</svg>
+									</button>
+									<button id="card-front-slow-audio" class="audio-btn" title="Listen Slowly">
+										<img src="res/主體.png" alt="Listen Slowly" />
+									</button>
+								</div>
+							</div>
+							<div class="front-row">
+								<p id="IPA"></p>
+							</div>
+							<div class="front-row meanings">
+								<p id="card-front-english"></p>
+								<span class="separator">;</span>
+								<p id="card-front-chinese"></p>
+							</div>
+						</div>
+						<div class="front-image-wrapper">
 							<img id="card-front-image" />
-						</p>
+						</div>
 					</div>
+				</div>
 					<div class="card-face card-back">
-						<img id="card-back-image" />
-						<span id="answer"></span>
-						<span id="card-front-word"></span>
-						<audio id="card-front-audio" controls></audio>
-						<p>
-							<span id="english-meaning"></span>
-							<span id="chinese-meaning"></span>
-						</p>
-							<span id="example-sentence1"></span>
-							<span id="example-english-translation1"></span>
-							<span id="example-chinese-translation1"></span>
-							<span id="example-sentence2"></span>
-							<span id="example-english-translation2"></span>
-							<span id="example-chinese-translation2"></span>						<!-- Remove the above attributes as needed. -->
+						<div class="back-container">
+							<div class="back-content">
+								<div id="card-back-header">
+									<img id="card-back-gender-icon" class="gender-icon" alt="" />
+									<span id="card-back-answer"></span>
+									<span id="card-back-word"></span>
+									<span id="card-back-pos">(n.)</span>
+									<div class="audio-buttons-container">
+										<button id="card-back-audio" class="audio-btn" title="Listen">
+											<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+												<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+												<path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+											</svg>
+										</button>
+										<button id="card-back-slow-audio" class="audio-btn" title="Listen Slowly">
+											<img src="res/主體.png" alt="Listen Slowly" />
+										</button>
+									</div>
+								</div>
+								<div class="back-row">
+									<p id="card-back-ipa"></p>
+								</div>
+								<div class="back-row meanings">
+									<p id="card-back-english"></p>
+									<span class="separator">;</span>
+									<p id="card-back-chinese"></p>
+								</div>
+							</div>
+							<div class="back-examples-wrapper">
+								<div id="card-back-examples">
+									<div class="example-container">
+										<span class="example-number">1. </span>
+										<div class="example-group">
+											<p id="example-sentence-1"></p>
+											<p id="example-english-1"></p>
+											<p id="example-chinese-1"></p>
+										</div>
+									</div>
+									<div class="example-container">
+										<span class="example-number">2. </span>
+										<div class="example-group">
+											<p id="example-sentence-2"></p>
+											<p id="example-english-2"></p>
+											<p id="example-chinese-2"></p>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
 					</div>
 					<!-- STUDENTS: End of recommended modifications -->
-				</button>
+				</div>
 			</div>
 			<!-- Navigation and learning progress buttons for the current flashcard -->
 			<div id="actions">

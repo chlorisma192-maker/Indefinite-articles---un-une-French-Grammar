@@ -226,6 +226,7 @@ main {
 
 .row-highlight {
 	background-color: #fff3cd;
+	outline: 2px solid #007acc;
 }
 
 .overdue-date {
@@ -240,6 +241,11 @@ main {
 	height: 100%;
 	position: relative;
 	perspective: 60rem;
+	width: 550px;
+	max-width: 100%;
+	aspect-ratio: auto; 
+	justify-self: center;
+	align-self: center;
 }
 
 #card-inner {
@@ -263,6 +269,9 @@ main {
 	justify-content: center;
 	padding: 2rem;
 	background-color: #fefefe;
+	background-image: url("res/paper background.jpg");
+	background-size: cover;
+	background-position: center;
 	border: 1px solid rgba(0, 0, 0, 0.1);
 	font-size: 150%;
 	border-radius: 1rem;
@@ -277,58 +286,341 @@ main {
 /* STUDENTS: Start of recommended modifications */
 /* You can alter colours, fonts, sizing, or layout for .card-front and .card-back below. */
 
-#part-of-speech {
-	font-size: 80%;
-	color: #2f38b5;
-	background-color: #309720;
-	margin-bottom: 0.5rem;
-}
 
 /* Styles for the front side of the card. */
 .card-front {
 	color: #11222d;
+	flex-direction: column;
+	justify-content: flex-start;
+	padding-top: 1rem;
 	/* Additional styles here (e.g., background-color: #bbccdd;) */
 }
 
-/* Add styles for additional elements on the front side here. Here is an example: */
+.front-container {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+	width: 100%;
+	align-items: center;
+	justify-content: flex-start;
+}
+
+.front-content {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+	width: 100%;
+	align-items: center;
+}
+
+.front-row {
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+	align-items: center;
+	width: 100%;
+}
+
+#card-front-blank {
+	font-size: 200%;
+	margin-right: 0.5rem;
+}
+
+.front-row:first-child {
+	flex-direction: row;
+	justify-content: center;
+	align-items: center;
+	gap: 0.3rem;
+	flex-wrap: wrap; 
+}
+
+.audio-buttons-container {
+	display: flex;
+	flex-direction: column;
+	gap: 0.2rem;
+	align-items: center;
+}
+
+.audio-btn {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+	background: none;
+	border: none;
+	cursor: pointer;
+	color: #11222d;
+	padding: 0.2rem;
+	border-radius: 50%;
+	transition: transform 0.1s, color 0.2s;
+}
+
+.audio-btn:hover {
+	transform: scale(1.1);
+	color: #007acc;
+}
+
+.audio-btn:active {
+	transform: scale(0.95);
+}
+
+.audio-btn svg,
+.audio-btn img {
+	width: 1.5em;
+	height: 1.5em;
+	stroke-width: 2.5;
+	object-fit: contain;
+}
+
+.front-row.meanings {
+	flex-direction: row;
+	justify-content: center;
+	gap: 0.3rem;
+}
+
+.separator {
+	color: #11222d;
+	font-size: 180%;
+	margin: 0;
+	line-height: 1;
+}
 
 #card-front-word {
-	font-size: 200%;
+	font-size:190%;
+}
+
+#card-front-pos {
+	font-size: 140%;
+	margin-left: 0.2rem;
+}
+
+#card-front-english,
+#card-front-chinese,
+#IPA {
+	margin: 0;
+	font-size: 180%;
+}
+
+/* #card-front-english color is set in the shared block below */
+
+/* #card-front-chinese color is set in the shared block below */
+
+#card-front-image {
+	width: 350px;
+	height: 350px;
+	object-fit: cover;
+}
+
+.front-image-wrapper {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin-top: 1rem;
 }
 
 /* Styles for the back side of the card. */
 .card-back {
 	transform: rotateY(180deg);
-	display: grid;
-	grid-template-columns: 1fr 1fr;
-	grid-template-rows: 1fr 1fr;
-	gap: 0.5rem;
+	flex-direction: row;
+	justify-content: space-between;
+	padding: 1rem 1.5rem 1rem 2rem;
+	gap: 2rem;
 	/* Additional styles here (e.g., background-color: #bbddcc;) */
 }
 
-/* Add styles for additional elements on the back side here. Here are some examples: */
+.back-container {
+	display: flex;
+	flex-direction: column;
+	gap: 2rem;
+	width: 100%;
+	height: 100%;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.back-content {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+	flex: 0 0 auto;
+	align-items: center; /* Center content horizontally */
+	text-align: center; /* Ensure text is centered */
+}
+
+.back-examples-wrapper {
+	flex: 1;
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-end;
+	width: 100%;
+	padding-bottom: 1.5rem;
+	padding-left: 2rem;
+}
+
+#card-back-header {
+	margin-bottom: 1rem;
+	color: #11222d;
+	display: flex;
+	flex-direction: row;
+	gap: 0.5rem;
+	align-items: center;
+	justify-content: center;
+	flex-wrap: nowrap; /* Prevent wrapping unless necessary, but mainly we rely on checking shrink */
+}
+
+/* Prevent layout shifts */
+.gender-icon,
+#card-back-pos,
+#card-front-pos,
+.audio-buttons-container {
+	flex-shrink: 0;
+}
+
+/* Allow text to shrink/truncate if needed */
+#card-back-answer,
+#card-back-word {
+	flex-shrink: 1;
+	min-width: 0;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.gender-icon {
+	height: 4rem;
+	width: auto;
+	object-fit: contain;
+	mix-blend-mode: multiply;
+	margin-right: 0.5rem;
+}
+
+#card-back-answer {
+	font-size: 190%;
+}
+
+#card-back-word {
+	font-size: 180%;
+}
 
 #card-back-pos {
-	padding: 1px 3px;
-	color: #777;
-	border: 1px solid #777;
-	border-radius: 2px;
-	font-size: 90%;
+	font-size: 140%;
+	margin-left: 0.2rem;
 }
 
-#card-back-image {
-	grid-column: 2 / 3;
-	grid-row: 1 / 2;
+.back-row {
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+	align-items: center;
+	width: 100%;
 }
 
-#card-back-audio {
-	grid-column: 1 / 2;
-	grid-row: 2 / 3;
+.back-row.meanings {
+	flex-direction: row;
+	justify-content: center;
+	gap: 0.3rem;
 }
 
-#card-back-video {
-	grid-column: 2 / 3;
-	grid-row: 2 / 3;
+#card-back-ipa,
+#card-back-english,
+#card-back-chinese {
+	margin: 0;
+	font-size: 160%;
+}
+
+/* #card-back-english color is set in the shared block below */
+
+/* #card-back-chinese color is set in the shared block below */
+
+#card-back-answer {
+	color: #49c8ff;
+	font-weight: bold;
+	text-transform: uppercase;
+}
+
+#card-back-word {
+	color: #11222d;
+}
+
+#card-back-examples {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+	width: 100%;
+}
+
+.example-container {
+	display: flex;
+	flex-direction: row;
+	gap: 0.3rem;
+	align-items: flex-start;
+}
+
+.example-number {
+	font-weight: bold;
+	color: #11222d;
+	font-size: 110%;
+	flex-shrink: 0;
+	margin-top: 0; /* Align with top of the first line */
+}
+
+.example-group {
+	display: flex;
+	flex-direction: column;
+	gap: 0.3rem;
+}
+
+.example-group p {
+	margin: 0;
+	font-size: 110%;
+}
+
+#example-sentence-1,
+#example-sentence-2,
+#example-english-1,
+#example-english-2,
+#example-chinese-1,
+#example-chinese-2,
+#card-back-english,
+#card-back-chinese,
+#card-front-english,
+#card-front-chinese {
+	font-weight: bold;
+	color: #11222d;
+	margin-bottom: 0.2rem;
+	cursor: pointer;
+	transition: transform 0.1s, color 0.2s;
+	display: block;
+	width: fit-content;
+}
+
+#example-sentence-1:hover,
+#example-sentence-2:hover,
+#example-english-1:hover,
+#example-english-2:hover,
+#example-chinese-1:hover,
+#example-chinese-2:hover,
+#card-back-english:hover,
+#card-back-chinese:hover,
+#card-front-english:hover,
+#card-front-chinese:hover {
+	color: #007acc;
+	transform: scale(1.1);
+}
+
+#example-english-1,
+#example-english-2,
+#card-back-english,
+#card-front-english {
+	color: #000000;
+	font-family: "Courier New", Courier, monospace;
+}
+
+#example-chinese-1,
+#example-chinese-2,
+#card-back-chinese,
+#card-front-chinese {
+	color: #000000;
 }
 
 /* STUDENTS: End of recommended modifications */
@@ -371,9 +663,40 @@ main {
 }
 
 #btn-good {
-	background-color: #ccffcc;
+	background-color: #ffffcc;
 }
 
 #btn-easy {
-	background-color: #ccccff;
+	background-color: #ccffcc;
+}
+
+.level-again {
+	background-color: #ffcccc;
+}
+
+.level-good {
+	background-color: #ffffcc;
+}
+
+.level-easy {
+	background-color: #ccffcc;
+}
+
+.ipa-reading {
+	background-image: linear-gradient(to right, #e60000 50%, var(--inactive-color, #11222d) 50%);
+	background-size: 200% 100%;
+	background-position: 100% 0;
+	-webkit-background-clip: text;
+	background-clip: text;
+	color: transparent !important;
+	animation: ipa-wipe var(--duration, 1s) linear forwards;
+}
+
+.highlight-red {
+	color: rgb(255, 61, 61) !important;
+}
+
+@keyframes ipa-wipe {
+	from { background-position: 100% 0; }
+	to { background-position: 0 0; }
 }
